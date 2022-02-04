@@ -51,6 +51,7 @@ rust_library {
     apex_available: [
         "//apex_available:platform",
         "com.android.bluetooth",
+        "com.android.compos",
         "com.android.resolv",
         "com.android.uwb",
         "com.android.virt",
@@ -66,6 +67,9 @@ rust_test {
     srcs: ["src/lib.rs"],
     test_suites: ["general-tests"],
     auto_gen_config: true,
+    test_options: {
+        unit_test: false,
+    },
     edition: "2015",
     rustlibs: [
         "liblibc",
